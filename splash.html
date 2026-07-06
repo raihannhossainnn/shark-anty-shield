@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>Shark Anty Pro</title>
+<style>
+  body {
+    margin: 0; padding: 0;
+    width: 100vw; height: 100vh;
+    background: #090a0f;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    font-family: 'Segoe UI', Inter, sans-serif;
+    overflow: hidden;
+    color: #fff;
+    -webkit-app-region: drag;
+  }
+  .container {
+    text-align: center;
+    position: relative;
+  }
+  .logo {
+    font-size: 64px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px rgba(0, 242, 254, 0.4);
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+  }
+  .subtitle {
+    font-size: 14px;
+    color: #707593;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+  }
+  .loader-bar {
+    width: 240px; height: 3px;
+    background: #161925;
+    border-radius: 4px;
+    margin-top: 40px;
+    position: relative; overflow: hidden;
+  }
+  .loader-fill {
+    width: 40%; height: 100%;
+    background: linear-gradient(90deg, #00f2fe, #4facfe);
+    box-shadow: 0 0 10px #00f2fe;
+    position: absolute;
+    animation: slide 1.5s infinite ease-in-out;
+  }
+  @keyframes slide {
+    0% { left: -40%; }
+    100% { left: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="logo">SHARK ANTY</div>
+  <div class="subtitle">Next-Gen Anti-Detect Virtuality</div>
+  <div class="loader-bar">
+    <div class="loader-fill"></div>
+  </div>
+</div>
+</body>
+</html>

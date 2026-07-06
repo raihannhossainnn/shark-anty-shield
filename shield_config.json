@@ -1,0 +1,23 @@
+{
+  "dnsLeakProtection": true,
+  "proxyDnsMask": "N/A",
+  "webrtcProtection": "disabled",
+  "canvasProtection": true,
+  "webglProtection": true,
+  "audioProtection": true,
+  "fontProtection": true,
+  "navigatorProtection": true,
+  "propertyProtection": true,
+  "ipBlacklistBypass": true,
+  "cpaTrackerBypass": true,
+  "headerSpoofing": true,
+  "cookieIsolation": true,
+  "timezone": "based_on_ip",
+  "language": "based_on_ip",
+  "hardwareConcurrency": 8,
+  "deviceMemory": 8,
+  "platform": "MacIntel",
+  "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+  "screenResolution": "390x844",
+  "os": "ios"
+}
